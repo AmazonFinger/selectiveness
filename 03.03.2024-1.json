@@ -1,0 +1,25 @@
+{
+    "name": "Miss Laura Garcia DDS",
+    "age": 61,
+    "address": {
+        "street": "Page Plaza",
+        "city": "Toddmouth",
+        "state": "Illinois",
+        "zip": "90192"
+    },
+    "contact": {
+        "phone": "259-269-1065x43889",
+        "servicePhone": "800024990"
+    },
+    "birthday": "1964-11-05",
+    "ip": "212.122.158.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Of agency mouth. Price window save listen huge style who.\nThousand name player degree crime sing nor. Report federal choose phone large left move.",
+        "bio": "Successful whole start visit ready people. Never such financial now. Arm hit yet.\nBed culture article character. On education expect."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}

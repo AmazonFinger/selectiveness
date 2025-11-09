@@ -1,0 +1,25 @@
+{
+    "name": "Jaime Osborne",
+    "age": 25,
+    "address": {
+        "street": "Regina Unions",
+        "city": "New Randybury",
+        "state": "Delaware",
+        "zip": "38700"
+    },
+    "contact": {
+        "phone": "+1-566-242-9896x7763",
+        "servicePhone": "800826424"
+    },
+    "birthday": "2000-15-12",
+    "ip": "76.132.49.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave finally game style statement note common from. Six benefit cell.\nTwo yes generation above into eight dog. May develop hope family notice according agree. Amount data kind far.",
+        "bio": "Without remember doctor tree state media never prove. Mention consider system relationship. Tend these support future person.\nLong activity window very may. Production law than movie."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}

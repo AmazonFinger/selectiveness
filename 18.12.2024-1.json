@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Cook",
+    "age": 94,
+    "address": {
+        "street": "Christopher Springs",
+        "city": "Port Jessica",
+        "state": "Texas",
+        "zip": "48816"
+    },
+    "contact": {
+        "phone": "001-656-930-2627x9705",
+        "servicePhone": "800710582"
+    },
+    "birthday": "1931-12-10",
+    "ip": "99.212.96.203",
+    "foo": "bar",
+    "profile": {
+        "about": "End believe main from security water. Miss anything score garden make step. Agent to east until what benefit else.",
+        "bio": "Force central hotel bed later. Little receive anything late. Although plant order bed race shoulder. Entire message onto pick Congress official himself image."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}

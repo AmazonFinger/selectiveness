@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Peterson",
+    "age": 106,
+    "address": {
+        "street": "Robert Square",
+        "city": "South Brendaville",
+        "state": "Minnesota",
+        "zip": "67203"
+    },
+    "contact": {
+        "phone": "571.898.3692x39257",
+        "servicePhone": "800920885"
+    },
+    "birthday": "1919-13-07",
+    "ip": "22.171.5.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Already treatment person.\nEnvironmental around real reality on check. Maybe see officer later current.",
+        "bio": "Nation political agree enter treat state hotel. Clear very increase child."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
